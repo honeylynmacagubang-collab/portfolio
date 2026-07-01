@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Honey Macagubang | Portfolio</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Poppins,sans-serif;
+background:#f5f7fb;
+color:#333;
+line-height:1.6;
+}
+
+header{
+background:linear-gradient(135deg,#2563eb,#1e40af);
+padding:80px 20px;
+text-align:center;
+color:white;
+}
+
+.profile{
+width:170px;
+height:170px;
+border-radius:50%;
+border:5px solid white;
+object-fit:cover;
+margin-bottom:20px;
+animation:fadeIn 1.2s ease;
+}
+
+h1{
+font-size:38px;
+}
+
+.subtitle{
+font-size:18px;
+opacity:.9;
+margin-top:10px;
+}
+
+.btn{
+display:inline-block;
+padding:14px 30px;
+background:white;
+color:#2563eb;
+border-radius:30px;
+text-decoration:none;
+font-weight:600;
+margin-top:25px;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+box-shadow:0 10px 20px rgba(0,0,0,.15);
+}
+
+.container{
+max-width:1100px;
+margin:auto;
+padding:50px 20px;
+}
+
+.section-title{
+text-align:center;
+font-size:32px;
+margin-bottom:40px;
+color:#1e40af;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 20px rgba(0,0,0,.05);
+margin-bottom:30px;
+transition:.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+}
+
+.skills{
+display:flex;
+flex-wrap:wrap;
+gap:12px;
+justify-content:center;
+}
+
+.skill{
+background:#2563eb;
+color:white;
+padding:10px 18px;
+border-radius:20px;
+font-size:14px;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.project{
+background:white;
+border-radius:15px;
+overflow:hidden;
+box-shadow:0 5px 15px rgba(0,0,0,.08);
+transition:.3s;
+}
+
+.project:hover{
+transform:scale(1.03);
+}
+
+.project img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+
+.project-content{
+padding:20px;
+}
+
+footer{
+background:#1e293b;
+color:white;
+text-align:center;
+padding:25px;
+margin-top:60px;
+}
+
+@keyframes fadeIn{
+
+from{
+opacity:0;
+transform:translateY(20px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+@media(max-width:768px){
+
+h1{
+font-size:28px;
+}
+
+.section-title{
+font-size:26px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<img src="profile.jpg" class="profile">
+
+<h1>Honey Macagubang</h1>
+
+<p class="subtitle">
+Teacher II | Administrative Support | Aspiring Virtual Assistant
+</p>
+
+<a href="resume.pdf" class="btn" download>
+Download Résumé
+</a>
+
+</header>
+
+<div class="container">
+
+<section>
+
+<h2 class="section-title">
+About Me
+</h2>
+
+<div class="card">
+
+<p>
+
+I am a dedicated educator with experience in teaching, administrative tasks, report preparation, digital tools, and educational technology. I am currently expanding my skills toward remote work opportunities in administrative support and virtual assistance.
+
+</p>
+
+</div>
+
+</section>
+
+
+<section>
+
+<h2 class="section-title">
+
+Skills
+
+</h2>
+
+<div class="skills">
+
+<div class="skill">Microsoft Office</div>
+
+<div class="skill">Google Workspace</div>
+
+<div class="skill">Canva</div>
+
+<div class="skill">HTML</div>
+
+<div class="skill">CSS</div>
+
+<div class="skill">ChatGPT</div>
+
+<div class="skill">Data Entry</div>
+
+<div class="skill">Administrative Support</div>
+
+<div class="skill">Research</div>
+
+</div>
+
+</section>
+
+
+<section>
+
+<h2 class="section-title">
+
+Projects
+
+</h2>
+
+<div class="gallery">
+
+<div class="project">
+
+<img src="project1.jpg">
+
+<div class="project-content">
+
+<h3>Teacher Portfolio</h3>
+
+<p>
+Professional portfolio showcasing teaching experience and accomplishments.
+</p>
+
+</div>
+
+</div>
+
+<div class="project">
+
+<img src="project2.jpg">
+
+<div class="project-content">
+
+<h3>School Web Project</h3>
+
+<p>
+Simple school website developed using HTML and CSS.
+</p>
+
+</div>
+
+</div>
+
+<div class="project">
+
+<img src="project3.jpg">
+
+<div class="project-content">
+
+<h3>Digital Learning Materials</h3>
+
+<p>
+Interactive resources and educational materials created for students.
+</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section>
+
+<h2 class="section-title">
+
+Contact
+
+</h2>
+
+<div class="card">
+
+<p>Email: your@email.com</p>
+
+<p>OnlineJobs.ph Profile</p>
+
+<p>GitHub Profile</p>
+
+<p>LinkedIn Profile</p>
+
+</div>
+
+</section>
+
+</div>
+
+<footer>
+
+© 2026 Honey Macagubang
+
+</footer>
+
+</body>
+</html>
